@@ -125,3 +125,14 @@ Some websites use highly customized editors that may require additional handling
 ## Author
 
 Ibrahim Bileh
+
+
+
+<img width="1336" height="717" alt="image" src="https://github.com/user-attachments/assets/adfbc651-66b4-4b0c-a4e9-5067e8bdb3b0" />
+<img width="1290" height="536" alt="image" src="https://github.com/user-attachments/assets/e2d93433-867b-4101-919c-c15ffa82caa2" />
+<img width="806" height="434" alt="image" src="https://github.com/user-attachments/assets/031fe70b-ef18-42f2-bee4-c2b58263f845" />
+<img width="776" height="290" alt="image" src="https://github.com/user-attachments/assets/f720f0de-e660-4b4e-af0f-3a658eb6bc3e" />
+
+
+
+
