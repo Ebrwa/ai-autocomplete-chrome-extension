@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>AI Autocomplete Settings</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        padding: 20px;
+        max-width: 500px;
+      }
+
+      input {
+        width: 100%;
+        padding: 10px;
+        margin-top: 8px;
+      }
+
+      button {
+        margin-top: 12px;
+        padding: 10px 16px;
+        cursor: pointer;
+      }
+
+      #status {
+        margin-top: 12px;
+        color: green;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>AI Autocomplete Settings</h2>
+
+    <label for="apiKey">Gemini API Key</label>
+    <input id="apiKey" type="password" placeholder="Enter your Gemini API key" />
+
+    <button id="save">Save</button>
+
+    <p id="status"></p>
+
+    <script src="options.js"></script>
+  </body>
+</html>

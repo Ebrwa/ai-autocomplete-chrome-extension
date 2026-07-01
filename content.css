@@ -1,0 +1,12 @@
+#ai-suggestion-box {
+  position: absolute;
+  display: none;
+  color: #888;
+  background: white;
+  border: 1px solid #ddd;
+  padding: 6px 8px;
+  border-radius: 6px;
+  font-size: 14px;
+  z-index: 999999;
+  pointer-events: none;
+}

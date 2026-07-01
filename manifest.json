@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "AI Autocomplete Extension",
+  "version": "1.0.0",
+  "description": "AI autocomplete suggestions for text fields on any website.",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "<all_urls>",
+    "https://generativelanguage.googleapis.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "options_page": "options.html",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["content.css"]
+    }
+  ]
+}
